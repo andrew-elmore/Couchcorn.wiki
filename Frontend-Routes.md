@@ -1,0 +1,21 @@
+* /login
+  * loginForm
+* /signup
+  * newUserForm
+* /:accountId/users
+  * userSelect
+* /videos
+  * videoIndex
+    * videoIndexItem
+* /videos/:videoId
+  * videoPlayer
+* /categories
+  * categoryList
+    * category
+      * videoIndexItem
+* /categories/:categoryId
+  * category
+    * videoIndexItem
+* /list
+  * list
+    * videoIndexItem
